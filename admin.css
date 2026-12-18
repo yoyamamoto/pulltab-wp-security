@@ -1,0 +1,118 @@
+/* このスタイルシートはプラグイン専用の管理画面でのみ読み込む。 */
+.pulltab .pulltab-features { overflow-wrap: anywhere; }
+.pulltab .pulltab-features .pulltab-feature-status {
+	width: 26%;
+	text-align: center;
+	vertical-align: top;
+}
+.pulltab .pulltab-feature-icon { display: block; color: #646970; font-size: 22px; font-weight: 700; line-height: 1.25; }
+.pulltab .pulltab-feature-icon svg { display: block; margin: 0 auto; }
+.pulltab .pulltab-feature-icon--active { color: #71eb34; }
+.pulltab .pulltab-feature-icon--inactive { color: #d0d0d0; }
+.pulltab .pulltab-feature-status-label { display: block; margin-top: 4px; }
+
+.pulltab { max-width: 840px; color: #1d2327; }
+.pulltab .pulltab-intro { font-size: 14px; margin: 8px 0 21px; }
+.pulltab .pulltab-overview, .pulltab .pulltab-heading, .pulltab .pulltab-stats {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px 18px;
+}
+.pulltab .pulltab-overview, .pulltab .pulltab-heading { justify-content: space-between; }
+.pulltab .pulltab-overview { border-top: 3px solid #116862; background: #deefea; padding: 16px 20px; margin-bottom: 14px; }
+.pulltab .pulltab-stats, .pulltab .pulltab-stats li, .pulltab .pulltab-overview h3, .pulltab .pulltab-heading h3 { margin: 0; }
+.pulltab .pulltab-stats strong { font-size: 18px; font-variant-numeric: tabular-nums; }
+.pulltab .pulltab-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 18px 20px; margin: 0 0 12px; }
+.pulltab .pulltab-card p { margin: 9px 0 0; font-size: 14px; line-height: 1.65; }
+.pulltab .pulltab-card p + p { color: #434e58; margin-top: 4px; }
+.pulltab .pulltab-badge { display: inline-block; font-weight: 600; padding: 4px 10px; border-radius: 3px; }
+.pulltab .pulltab-review { background: #fff0cd; color: #6d3e00; }
+.pulltab .pulltab-unknown { background: #f1eafc; color: #5f3d80; }
+.pulltab .pulltab-info { background: #e8f3ff; color: #155383; }
+.pulltab .pulltab-ok { background: #e4f4ec; color: #125d45; }
+.pulltab .description { margin-top: 18px; }
+.pulltab .pulltab-nav { background: #fff; border: 1px solid #c3c4c7; padding: 10px 16px; margin: 0 0 22px; }
+.pulltab .pulltab-nav ul { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 0; }
+.pulltab .pulltab-nav li { margin: 0; }
+.pulltab .pulltab-module { border-top: 1px solid #c3c4c7; margin: 28px 0; padding: 16px 0 0; scroll-margin-top: 70px; }
+.pulltab .pulltab-module-title { font-size: 20px; margin: 0 0 12px; }
+.pulltab .pulltab-module .widefat { overflow-wrap: anywhere; }
+.pulltab .pulltab-module textarea { max-width: 100%; }
+.pulltab .pulltab-module form { margin: 1em 0; }
+
+/* XML-RPC：標準のチェックボックスを使い、キーボードやスクリーンリーダーで操作できるようにする。 */
+.pulltab .pulltab-xmlrpc-switch {
+	display: inline-flex;
+	gap: 12px;
+	align-items: center;
+	min-height: 44px;
+	cursor: pointer;
+}
+.pulltab .pulltab-xmlrpc-switch__control {
+	position: absolute;
+	inline-size: 1px;
+	block-size: 1px;
+	margin: 0;
+	opacity: 0;
+}
+.pulltab .pulltab-xmlrpc-switch__track {
+	position: relative;
+	flex: none;
+	inline-size: 76px;
+	block-size: 32px;
+	box-sizing: border-box;
+	border: 1px solid #535c63;
+	border-radius: 999px;
+	background: #646970;
+	color: #fff;
+	direction: ltr;
+	transition: background-color .16s ease, border-color .16s ease;
+}
+.pulltab .pulltab-xmlrpc-switch__thumb {
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px #0004;
+	transition: transform .16s ease;
+}
+.pulltab .pulltab-xmlrpc-switch__off,
+.pulltab .pulltab-xmlrpc-switch__on {
+	position: absolute;
+	top: 0;
+	line-height: 30px;
+	font-size: 12px;
+	font-weight: 700;
+}
+.pulltab .pulltab-xmlrpc-switch__off { right: 10px; }
+.pulltab .pulltab-xmlrpc-switch__on { display: none; left: 11px; }
+.pulltab .pulltab-xmlrpc-switch__control:checked + .pulltab-xmlrpc-switch__track {
+	background: #176196;
+	border-color: #124e79;
+}
+.pulltab .pulltab-xmlrpc-switch__control:checked + .pulltab-xmlrpc-switch__track .pulltab-xmlrpc-switch__thumb {
+	transform: translateX(44px);
+}
+.pulltab .pulltab-xmlrpc-switch__control:checked + .pulltab-xmlrpc-switch__track .pulltab-xmlrpc-switch__off { display: none; }
+.pulltab .pulltab-xmlrpc-switch__control:checked + .pulltab-xmlrpc-switch__track .pulltab-xmlrpc-switch__on { display: inline; }
+.pulltab .pulltab-xmlrpc-switch__control:focus + .pulltab-xmlrpc-switch__track {
+	outline: 2px solid #2271b1;
+	outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+	.pulltab .pulltab-xmlrpc-switch__track,
+	.pulltab .pulltab-xmlrpc-switch__thumb { transition: none; }
+}
+@media (forced-colors: active) {
+	.pulltab .pulltab-xmlrpc-switch__control {
+		position: static;
+		inline-size: 1em;
+		block-size: 1em;
+		opacity: 1;
+	}
+	.pulltab .pulltab-xmlrpc-switch__track { display: none; }
+}

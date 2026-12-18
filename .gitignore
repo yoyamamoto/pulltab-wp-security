@@ -1,0 +1,17 @@
+# OS・エディターの作業ファイル
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# ローカルの設定・ログ・バックアップ
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+
+# 配布用ZIP（プラグイン直下）
+/*.zip
